@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f7ef">
+  <title>A1les</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f16a43'/%3E%3C/svg%3E">
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0;
+      background: #f9f7ef;
+      color: #152c3e;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 3rem 1rem 16vh;
+      background: radial-gradient(ellipse at 50% 31%, #fffdf6 5%, transparent 66%);
+    }
+    .profile { text-align: center }
+    .sun { display: block; margin: 0 auto; width: clamp(72px, 10vw, 112px) }
+    h1 {
+      font: normal clamp(5rem, min(13vw, 21vh), 10.5rem)/1.06 Georgia, "Times New Roman", serif;
+      letter-spacing: -.035em;
+      margin: .09em .035em .22em 0;
+    }
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: .65rem;
+      background: #152c3e;
+      color: #fffdf6;
+      border-radius: 2rem;
+      padding: .88rem 1.44rem;
+      font-size: 1rem;
+      font-weight: 550;
+      line-height: 1.25;
+      text-decoration: none;
+      transition: background-color .2s;
+    }
+    a:hover { background: #245673 }
+    a:focus-visible { outline: 3px solid #e66437; outline-offset: 5px }
+    .waves {
+      position: absolute;
+      z-index: -1;
+      bottom: -1px;
+      width: 100%;
+      height: 36%;
+      pointer-events: none;
+    }
+    @media (max-width: 650px) {
+      h1 { font-size: clamp(4.75rem, 25vw, 7rem); margin-block: .2em .37em }
+      main { padding-bottom: 14vh }
+      .waves { width: 160%; height: 30% }
+    }
+    @media (max-height: 480px) {
+      main { padding: 1rem 1rem 13vh }
+      .sun { width: 60px }
+      h1 { margin-block: .06em .18em; font-size: 4.5rem }
+      a { padding: .6rem 1.15rem }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="profile">
+      <svg class="sun" aria-hidden="true" viewBox="0 0 112 70" fill="none">
+        <path fill="#f16a43" d="M20 44a36 36 0 0 1 72 0Z"/>
+        <g stroke="#f16a43" stroke-linecap="round">
+          <path stroke-width="2.8" d="M13 49h86"/>
+          <path stroke-width="2" d="M25 54h62"/>
+          <path stroke-width="1.6" d="M35 59h42"/>
+          <path stroke-width="1.2" d="M46 64h20"/>
+        </g>
+      </svg>
+      <h1>A1les</h1>
+      <a href="https://github.com/A1les" aria-label="A1les on GitHub">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor" d="M12 .6a11.6 11.6 0 0 0-3.67 22.6c.58.1.8-.25.8-.56v-2.16c-3.25.7-3.93-1.38-3.93-1.38-.53-1.33-1.3-1.69-1.3-1.69-1.05-.72.08-.7.08-.7 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.74 1.27 3.4.97.1-.75.41-1.27.74-1.56-2.59-.29-5.31-1.29-5.31-5.74 0-1.27.46-2.3 1.2-3.11-.12-.3-.52-1.48.12-3.08 0 0 .97-.31 3.19 1.19a11 11 0 0 1 5.81 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.08.74.81 1.2 1.84 1.2 3.11 0 4.46-2.73 5.45-5.32 5.74.42.36.79 1.07.79 2.17v3.15c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .6Z"/>
+        </svg>
+        GitHub
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true">
+          <path d="M3 13 13 3M4 3h9v9" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+    <svg class="waves" aria-hidden="true" viewBox="0 0 1440 320" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="water" x2="0" y2="1">
+          <stop stop-color="#b4d3d0"/>
+          <stop offset=".45" stop-color="#6b9fa9"/>
+          <stop offset="1" stop-color="#234863"/>
+        </linearGradient>
+        <path id="ridge" d="M-20 45C200-13 335 184 622 119S946 11 1168 96Q1330 156 1460 78"/>
+        <path id="foam" d="M-20 127C175 52 397 247 693 170S1170 -19 1460 52"/>
+        <path id="tide" d="M-20 161C330 47 695 343 1130 163Q1320 95 1460 120"/>
+        <path id="swell" d="M-20 251C312 285 342 139 662 208S1068 314 1460 180"/>
+        <path id="shore" d="M-20 203C380 114 714 404 1062 249Q1330 135 1460 210"/>
+        <g id="lines">
+          <use href="#shore"/><use href="#shore" y="6"/><use href="#shore" y="12"/>
+          <use href="#shore" y="18"/><use href="#shore" y="24"/>
+        </g>
+      </defs>
+      <path fill="#e2ebe5" d="M-20 45C200-13 335 184 622 119S946 11 1168 96Q1330 156 1460 78V340H-20Z"/>
+      <g fill="none" stroke="#98b9bc" stroke-width="1" opacity=".65">
+        <use href="#ridge"/><use href="#ridge" y="9"/><use href="#ridge" y="18"/><use href="#ridge" y="27"/><use href="#ridge" y="36"/>
+      </g>
+      <path fill="url(#water)" d="M-20 127C175 52 397 247 693 170S1170 -19 1460 52V340H-20Z"/>
+      <g fill="none" stroke="#f7f6e9" opacity=".58" stroke-width="1.3">
+        <use href="#foam"/><use href="#foam" y="6"/><use href="#foam" y="12"/><use href="#foam" y="18"/><use href="#foam" y="24"/>
+        <use href="#foam" y="30"/><use href="#foam" y="36"/><use href="#foam" y="42"/><use href="#foam" y="48"/><use href="#foam" y="54"/>
+      </g>
+      <path fill="#538695" d="M-20 161C330 47 695 343 1130 163Q1320 95 1460 120V340H-20Z"/>
+      <g fill="none" stroke="#b6d8d1" opacity=".6">
+        <use href="#tide"/><use href="#tide" y="7"/><use href="#tide" y="14"/><use href="#tide" y="21"/>
+        <use href="#tide" y="28"/><use href="#tide" y="35"/><use href="#tide" y="42"/>
+      </g>
+      <path fill="#2b596e" d="M-20 251C312 285 342 139 662 208S1068 314 1460 180V340H-20Z"/>
+      <g fill="none" stroke="#79adba" opacity=".7">
+        <use href="#swell" y="6"/><use href="#swell" y="12"/><use href="#swell" y="18"/><use href="#swell" y="24"/>
+      </g>
+      <path fill="#173a54" d="M-20 203C380 114 714 404 1062 249Q1330 135 1460 210V340H-20Z"/>
+      <g fill="none" stroke="#60889b" stroke-width="1" opacity=".65">
+        <use href="#lines" y="5"/><use href="#lines" y="35"/><use href="#lines" y="65"/><use href="#lines" y="95"/>
+        <use href="#lines" y="125"/>
+      </g>
+    </svg>
+  </main>
+</body>
+</html>
